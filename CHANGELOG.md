@@ -17,3 +17,6 @@
 
 ## 1.0.5
 - New icon for the directory listing; the skill itself is unchanged.
+
+## 1.0.6
+- New author name, MDS STUDIO, and a new repository address; the skill itself is unchanged.
