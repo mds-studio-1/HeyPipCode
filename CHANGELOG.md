@@ -8,3 +8,6 @@
 
 ## 1.0.2
 - Clearer wording of how the skill is called by name.
+
+## 1.0.3
+- New icon for the directory listing.

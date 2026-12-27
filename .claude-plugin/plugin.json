@@ -1,7 +1,7 @@
 {
   "name": "heypipcode",
   "displayName": "HeyPipCode",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Code review for any language: bugs, security, performance and readability, with severity levels and a concrete fix for every finding.",
   "author": {
     "name": "Pip-Skill"
