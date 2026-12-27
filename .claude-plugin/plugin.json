@@ -1,14 +1,14 @@
 {
   "name": "heypipcode",
   "displayName": "HeyPipCode",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Code review for any language: bugs, security, performance and readability, with severity levels and a concrete fix for every finding.",
   "author": {
-    "name": "Pip-Skill"
+    "name": "MDS STUDIO"
   },
   "license": "MIT",
-  "homepage": "https://github.com/Pip-Skill/HeyPipCode",
-  "repository": "https://github.com/Pip-Skill/HeyPipCode",
+  "homepage": "https://github.com/mds-studio-1/HeyPipCode",
+  "repository": "https://github.com/mds-studio-1/HeyPipCode",
   "keywords": [
     "code-review",
     "review",

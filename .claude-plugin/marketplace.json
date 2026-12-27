@@ -1,7 +1,7 @@
 {
   "name": "heypipcode",
   "owner": {
-    "name": "Pip-Skill"
+    "name": "MDS STUDIO"
   },
   "description": "HeyPipCode — code review for any language.",
   "plugins": [
@@ -9,7 +9,7 @@
       "name": "heypipcode",
       "source": "./",
       "description": "Code review for any language: bugs, security, performance and readability.",
-      "version": "1.0.5"
+      "version": "1.0.6"
     }
   ]
 }
