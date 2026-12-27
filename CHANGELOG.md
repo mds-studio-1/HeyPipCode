@@ -11,3 +11,6 @@
 
 ## 1.0.3
 - New icon for the directory listing.
+
+## 1.0.4
+- Removed the icon; the skill itself is unchanged.
