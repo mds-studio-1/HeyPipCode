@@ -30,4 +30,4 @@ HeyPipCode is a single instruction file for Claude. It holds only written instru
 
 ## License
 
-MIT, Pip-Skill.
+MIT License.

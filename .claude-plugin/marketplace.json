@@ -3,13 +3,13 @@
   "owner": {
     "name": "Pip-Skill"
   },
-  "description": "HeyPipCode — code review for any language, from Pip-Skill.",
+  "description": "HeyPipCode — code review for any language.",
   "plugins": [
     {
       "name": "heypipcode",
       "source": "./",
       "description": "Code review for any language: bugs, security, performance and readability.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }

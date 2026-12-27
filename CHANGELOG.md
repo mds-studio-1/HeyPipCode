@@ -5,3 +5,6 @@
 
 ## 1.0.1
 - Plain-language checklist and README for the directory review: no code snippets, commands or links in the skill text.
+
+## 1.0.2
+- Clearer wording of how the skill is called by name.
